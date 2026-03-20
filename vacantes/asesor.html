@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud de vacante de asesor financiero</title>
+</head>
+<body>
+   <header>
+        <h1>Solicitud de vacante para asesor financiero</h1>
+     <hr>
+     
+     <h2>Informacion de los detalles de la vacante que se quiere solicitar</h2>
+
+     <h3>Sueldo</h3>
+     <p>$14,600 MXN mensuales</p>
+
+     <h3>Horario semanal</h3>
+     <p>Jornada Diaria: Con jornadas de 8 horas de Lunes a viernes y con descanso en fines de semana</p>
+
+     <h3>Ubicacion de contacto, Corporativo Banorte</h3>
+     <p>Edificio Santa Fe. Prolongación Paseo de la Reforma 1230 Col. Cruz Manca Santa Fe , C.P. 05349 Tel. +52 (55) 1103 4000. Edificio Torre Mayor.</p>
+     
+     <h3>Tiempo de contrato</h3>
+     <p>Contratos de asesoramiento se firman por 12 meses</p>
+
+     <p>Completa el siguiente formulario para registrar tu informacion necesaria para el papeleo</p>
+
+    </header>
+    <hr>
+<main>
+    <section>
+        <h2>Formulario de registro de Datos</h2>
+        <form action="#" method="post">
+            <h3>Datos personales </h3>
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+            <br>
+            <br>
+            <label for="Correo ">Correo electronico</label>
+            <input type="email" name="correo" id="correo" required>
+            <br>
+            <br>
+            <label for="edad">Edad</label>
+            <input type="number" id="edad" min="13" max="40" required>
+            <br>
+            <br>
+            <label for="tel">Nummero telefonico:</label>
+            <input type="tel" id="tel" min="10" max="10" name="tel" required>
+            
+            <h3>Genero</h3>
+
+            <input type="radio" id="masculino" name="genero" value="masculino">
+            <label for="masculino">Masculino</label>
+            <br>
+            <input type="radio" id="femenino" name="genero" value="femenino">
+            <label for="femenino">Femenino</label>
+            <br>
+                  <input type="radio" id="ardilla" name="genero" value="ardilla">
+            <label for="ardilla">Ardilla</label>
+            <br>
+                   <input type="radio" id="dante" name="genero" value="dante">
+            <label for="dante">Dante</label>
+<br>
+<h3>Nivel de estudios maximo concluidos</h3>
+<label for="estudios">Nivel de estudios terminados</label>
+<br>
+<select name="estudios" id="estudios">
+<option value="secundaria">Secundaria</option>
+<option value="bachillerato">Bachillerato</option>
+<option value="licenciatura">Licenciatura</option>
+<option value=""></option>
+</select>
+<br><br>
+<h3>Revision de curriculum vitae (CV)</h3>
+<br><br>
+<input type="file" id="avanzado" name="avanzado">
+<br>
+<label for="avanzado"></label>
+<textarea name="comentarios" id="comentarios" rows="4" cols="40"  placeholder="Escribe aqui tu experiencia laboral o tus cualidades"></textarea>
+<br>
+<button onclick="asesor()" type="submit">Enviar registro</button>
+<button type="reset">limpiar formulario</button>
+
+<script src="js/fuctions.js"></script>
+
+
+</body>
+</html>
